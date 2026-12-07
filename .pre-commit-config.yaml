@@ -36,14 +36,14 @@ repos:
       - id: ruff-format
 
   - repo: https://github.com/rbubley/mirrors-prettier
-    rev: "v3.10.1"
+    rev: "v3.10.2"
     hooks:
       - id: prettier
         types_or: [css, javascript, html, json, yaml, markdown]
         args: ["--config", ".prettierrc.yaml"]
 
   - repo: https://github.com/scop/pre-commit-shfmt
-    rev: v3.14.1-1
+    rev: v3.15.0-1
     hooks:
       - id: shfmt
         args: ["-w", "-i", "4", "-ci"]
